@@ -1,0 +1,36 @@
+{
+  "name": "web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "serve": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview",
+    "dev": "ng serve --proxy-config proxy.conf.json"
+  },
+  "dependencies": {
+    "@angular/animations": "18.2.14",
+    "@angular/cdk": "18.2.14",
+    "@angular/common": "18.2.14",
+    "@angular/compiler": "18.2.14",
+    "@angular/core": "18.2.14",
+    "@angular/forms": "18.2.14",
+    "@angular/material": "18.2.14",
+    "@angular/platform-browser": "18.2.14",
+    "@angular/platform-browser-dynamic": "18.2.14",
+    "@angular/router": "18.2.14",
+    "lucide-angular": "^0.553.0",
+    "zone.js": "^0.14.8"
+  },
+  "devDependencies": {
+    "@analogjs/vite-plugin-angular": "1.10.0",
+    "@tailwindcss/forms": "^0.5.10",
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.6",
+    "sass": "^1.93.3",
+    "tailwindcss": "^3.4.18",
+    "typescript": "5.5.4",
+    "vite": "^5.4.0",
+    "vite-tsconfig-paths": "^5.1.4"
+  }
+}
